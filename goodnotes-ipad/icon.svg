@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#0055D4"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5F0FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="108" y="96" width="256" height="320" rx="28" fill="#FFFFFF" opacity="0.96"/>
+  <rect x="108" y="96" width="44" height="320" rx="14" fill="#D6E6FF"/>
+  <line x1="176" y1="168" x2="328" y2="168" stroke="#C5D8F6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="176" y1="220" x2="328" y2="220" stroke="#C5D8F6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="176" y1="272" x2="296" y2="272" stroke="#C5D8F6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M180 330 Q218 292 252 326 T322 316" fill="none" stroke="#007AFF" stroke-width="12" stroke-linecap="round"/>
+  <g transform="translate(364 252) rotate(35)">
+    <rect x="-20" y="-110" width="40" height="176" rx="12" fill="url(#pen)" stroke="#0055D4" stroke-width="6"/>
+    <polygon points="-20,66 20,66 0,112" fill="#FFD60A" stroke="#0055D4" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="0" cy="104" r="5" fill="#1C1C1E"/>
+  </g>
+</svg>
